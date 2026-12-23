@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
